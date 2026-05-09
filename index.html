@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <nav>
+    <h2 class="logo">Portfolio</h2>
+    <i class="fas fa-bars menu-icon" onclick="toggleMenu()"></i>
+     <button id="theme-toggle">
+    <i class="fas fa-moon"></i>
+  </button>
+
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#project">projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="text fade-in">
+    <h3>Hello, It's Me</h3>
+    <h1>Dhusanthika</h1>
+    <h2>I’m a <span id="typing"></span></h2>
+
+    <div class="icons">
+      <a href="https://wa.me/94774648867" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://github.com/Dhusanthoika" target="_blank">
+      <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/asokumar-dhusanthika-a50b53278/" target="_blank">
+      <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+   <a href="cv.pdf" target="_blank">
+    <button>Download CV</button></a>
+  </div>
+
+  <div class="photo zoom">
+    <img src="IMAGE/profile.jpeg">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about slide">
+  <h2 style="text-align: center;">About Me</h2>
+
+  <div class="about-content">
+
+    <!-- LEFT IMAGE -->
+    <div class="about-image">
+      <img src="IMAGE/about2.jpg" alt="About Image">
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div class="about-text">
+      <p>
+        I am a motivated 1st year ICT undergraduate with a strong interest in networking, communication protocols, and modern web technologies. I enjoy turning ideas into functional digital solutions while improving my technical and problem-solving skills. I have hands-on experience in programming, database design, and web development, and I am continuously learning technologies such as TCP/IP and HTTP. My goal is to grow as
+         a skilled IT professional and contribute reliable, user-friendly solutions to real-world projects.
+      
+       
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!--Education-->
+<section id="education" class="section slide">
+  <h2 class="section-title">My <span>Education</span></h2>
+  
+  <div class="education-container">
+    <div class="edu-box">
+      <div class="edu-year">2022 - Present</div>
+      <div class="edu-content">
+        <i class="fas fa-university"></i>
+        <h3>BICT (Hons) in Information  Communication Technology</h3>
+        <h4>University of South Eastern Sri Lanka</h4>
+        <p>I am 2 <sup>st</sup> year student of south Eastern university. </p>
+      </div>
+    </div>
+
+    <div class="edu-box">
+      <div class="edu-year">2019-2022</div>
+      <div class="edu-content">
+        <i class="fas fa-school"></i>
+        <h3>Advanced Level (A/L)</h3>
+        <h4>Hightlands National College- Hatton</h4>
+        <p>Completed secondary education with a focus on Information Communication  Technology in Bio Systems Technology Stream</p>
+        <div class="results-grid">
+          <span class="result-tag">BST: B</span>
+          <span class="result-tag">SFT B</span>
+          <span class="result-tag">ICT: B</span>
+          <span class="result-tag">Z SCORE: 1.632</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-box">
+      <div class="edu-year">2019</div>
+      <div class="edu-content">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Ordinary Level (O/L)</h3>
+        <h4>watawala T.M.V</h4>
+        <p>Successfully completed with distinctions in Mathematics and Science.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- SKILLS -->
+ 
+<section id="skills" class="section">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="services-container">
+        <div class="service-box">
+            <i class="fas fa-code"></i>
+            <h3>programming </h3>
+            <p>I have a strong foundation in C and Java programming and enjoy solving problems using logical thinking and object-oriented concepts. I regularly practice coding to improve my skills, write clean code, and build efficient solutions. </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+
+        <div class="service-box">
+            <i class="fas fa-paint-brush"></i>
+            <h3>UI/UX Design</h3>
+            <p>Creating intuitive and beautiful user interfaces that provide the best user experience for your customers.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+
+        <div class="service-box">
+            <i class="fas fa-globe"></i>
+            <h3>Web Development</h3>
+            <p>Developing responsive and functional mobile applications for Android and iOS platforms tailored to your needs.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="service-box">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+            <p>I have knowledge of database design principles and SQL operations. I can create normalized databases, write queries, and design ER diagrams. I focus on data accuracy, structure, and performance optimization in small to medium projects.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="service-box">
+            <i class="fas fa-network-wired"></i>
+            <h3>Networking & Protocol</h3>
+            <p>I am learning the fundamentals of networking and communication protocols. I understand the OSI model, TCP/IP concepts, and how devices communicate over networks. I practice network simulations to strengthen practical understanding.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</section>
+<!---project--->
+<section id="project" class="section slide">
+  <h2 class="section-title">My <span>Projects</span></h2>
+
+  <div class="projects-container">
+    <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/project1.png" alt="Project 1">
+      </div>
+      <div class="project-info">
+        <h3>Mini File Explorer</h3>
+        <p>Developed a desktop-based file explorer using Java and JavaFX, supporting file navigation and basic file management operations such as viewing, organizing, and accessing system files.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhusanthoika/fileexplorer" target="_blank">
+          <i class="fab fa-github"></i> Code
+          </a>
+          <a href="https://dhusanthoika.github.io/fileexplorer/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/project2.png" alt="Project 2">
+      </div>
+      <div class="project-info">
+        <h3>Restaurant Website</h3>
+        <p>Designed and developed a responsive restaurant website using HTML, CSS, and JavaScript, featuring modern UI design, menu display, and user-friendly navigation.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhusanthoika/resturant-website" target="_blank"><i class="fab fa-github"></i> Code</a>
+          <a href="  https://dhusanthoika.github.io/resturant-website/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/project3.png" alt="Project 3">
+      </div>
+      <div class="project-info">
+        <h3>Employee Management</h3>
+        <p>Built a console-based employee management system using C programming to handle employee records, including data storage, retrieval, and basic operations.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhusanthoika/Employee-ManagementSystem" target="_blank"><i class="fab fa-github"></i> Code</a>
+          <a href="https://dhusanthoika.github.io/Employee-ManagementSystem/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/mobileapp.png" alt="Project 3">
+      </div>
+      <div class="project-info">
+        <h3>Disaster Management Mobile Application</h3>
+        <p>Designed a mobile application UI using Figma focused on disaster alerts and emergency communication, emphasizing usability, accessibility, and intuitive user experience.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhusanthoika/Employee-ManagementSystem" target="_blank"><i class="fab fa-github"></i> Code</a>
+          <a href="https://www.figma.com/proto/0Q2FvVoX3r4KYcsHfZjZLy/Disaster-Alert?node-id=232-239&starting-point-node-id=232%3A266&t=iCC8GZLENfl3Ghda-1" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+       
+    </div>
+     <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/portfolio.png" alt="Project 3">
+      </div>
+    <div class="project-info">
+        <h3>Personal Portfolio</h3>
+        <p>Developed a personal portfolio website using HTML, CSS, and JavaScript to showcase my skills, projects, and academic background with responsive design and interactive features.</p>
+        <div class="project-links">
+          <a href="https://github.com/Dhusanthoika/protfolio.git" target="_blank"><i class="fab fa-github"></i> Code</a>
+          <a href="https://dhusanthoika.github.io/personal-portfolio/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+  </div>
+  <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/resturant.png" alt="Project 3">
+      </div>
+    <div class="project-info">
+        <h3>AI-Based Restaurant Website</h3>
+        <p>Created a restaurant website using AI-assisted tools, focusing on rapid development, modern UI design, and responsive layout for an improved user experience.</p>
+        <div class="project-links">
+          
+          <a href="https://gregarious-kelpie-8d1cb6.netlify.app/"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+  </div>
+  <div class="project-card">
+      <div class="project-img">
+        <img src="IMAGE/diet.png" alt="Project 3">
+      </div>
+    <div class="project-info">
+        <h3>Diet Tracker Web Application</h3>
+        <p>Developed a diet tracking web application deployed on Vercel, allowing users to monitor daily food intake and maintain a healthy lifestyle through a simple interface.</p>
+        <div class="project-links">
+          
+          <a href="https://golden-sprite-9c9130.netlify.app/"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+  </div>
+  </div>
+</section>
+<!-- CONTACT -->
+
+<section id="contact" class="section slide">
+  <h2 style="text-align: center;">Contact Me</h2>
+
+  <form class="contact-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" placeholder="Enter your first name" required>
+      </div>
+      <div class="form-group">
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" placeholder="Enter your last name" required>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="Enter your mobile number" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Your message here..." required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+<footer>
+  <p>© 2026 Dhusanthika | ICT Undergraduate </p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
